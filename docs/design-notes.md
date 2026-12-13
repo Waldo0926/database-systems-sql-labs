@@ -46,8 +46,8 @@ Cursors are included because they were a Lab 3 learning objective. For ordinary 
 
 The repository therefore separates:
 
-- `06_stored_procedures.sql` — preferred set-based versions;
-- `07_cursor_exercises.sql` — correct cursor-based learning versions.
+- `06_stored_procedures.sql`: preferred set-based versions;
+- `07_cursor_exercises.sql`: correct cursor-based learning versions.
 
 ## Public-repository scope
 
