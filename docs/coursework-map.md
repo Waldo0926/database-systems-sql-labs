@@ -2,7 +2,7 @@
 
 This document maps the original **Database Systems (数据库系统概论)** labs to the cleaned portfolio implementation.
 
-## Lab 1 — Interactive SQL operations
+## Lab 1: Interactive SQL operations
 
 Original objectives:
 
@@ -23,7 +23,7 @@ Portfolio implementation:
 
 Notable correction: the original “projects using every part supplied by S1” query compared only counts. The portfolio version uses the correct double-`NOT EXISTS` relational-division pattern.
 
-## Lab 2 — Integrity constraints and triggers
+## Lab 2: Integrity constraints and triggers
 
 Original objectives:
 
@@ -42,13 +42,13 @@ Portfolio implementation:
 
 The trigger is deliberately set-based. SQL Server triggers fire once per statement, not once per row, so production-quality trigger code must correctly handle multiple rows in `inserted` and `deleted`.
 
-## Lab 3 — Stored procedures and cursors
+## Lab 3: Stored procedures and cursors
 
 Original objectives:
 
 - count grade bands using stored procedures/cursors;
 - calculate course averages;
-- convert numeric grades into A–E grade levels.
+- convert numeric grades into A to E grade levels.
 
 Portfolio implementation:
 

@@ -166,7 +166,7 @@ All verification checks passed.
 
 | Original lab | Topic | Portfolio implementation |
 | --- | --- | --- |
-| Lab 1 | Interactive SQL, DDL/DML, queries, indexes, views | `01`–`04` |
+| Lab 1 | Interactive SQL, DDL/DML, queries, indexes, views | `01` to `04` |
 | Lab 2 | Integrity constraints and triggers | `01`, `05` |
 | Lab 3 | Stored procedures and cursors | `06`, `07` |
 
